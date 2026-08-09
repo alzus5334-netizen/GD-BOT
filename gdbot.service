@@ -1,0 +1,15 @@
+[Unit]
+Description=GD-BOT Discord Bot
+After=network.target
+
+[Service]
+Type=simple
+User=gdbot
+WorkingDirectory=/home/gdbot/GD-BOT
+EnvironmentFile=/home/gdbot/GD-BOT/.env
+ExecStart=/home/gdbot/GD-BOT/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
