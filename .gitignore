@@ -1,10 +1,31 @@
+# Environment variables
 .env
+.env.local
+
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
 .Python
-env/
 venv/
+env/
+ENV/
+
+# Virtual environments
+.venv
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# Database
+data/
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
